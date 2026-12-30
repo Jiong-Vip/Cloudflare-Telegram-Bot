@@ -174,6 +174,11 @@ The bottom reply keyboard (📊 仪表盘, 🌐 域名, ⚙️ Workers, 📄 Pag
 * `/setup` and the control panel are reachable by anyone who knows the secure path. Treat that path like a password.
 * Rotate `UUID`, `CF_API_KEY`, and `TG_TOKEN` if any of them is exposed, then run `/setup` again.
 
+## Contact
+
+Questions and feedback via the Telegram two-way bot: [@Drzo_Talk_Bot](https://t.me/Drzo_Talk_Bot)
+(Messages are forwarded to me personally; never send passwords, tokens, or other secrets. Replies are best-effort.)
+
 ## Disclaimer
 
 This project is not affiliated with Cloudflare or Telegram. The bot holds your Cloudflare API key; guard the secret path and tokens carefully. Use at your own risk; the author is not liable for account or data loss.
