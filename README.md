@@ -174,6 +174,11 @@ Telegram 只需要机器人 Token。可选操作：在 BotFather 中执行 `/set
 * 任何知道保密路径的人都可以访问 `/setup` 与控制面板，请像对待密码一样对待该路径。
 * 若 `UUID`、`CF_API_KEY` 或 `TG_TOKEN` 任一泄露，请立即轮换并重新执行 `/setup`。
 
+## 联系方式
+
+问题与反馈可通过 Telegram 双向机器人联系：[@Drzo_Talk_Bot](https://t.me/Drzo_Talk_Bot)
+（消息会转发给我本人；请勿发送密码、Token 等敏感信息。回复不保证时效。）
+
 ## 免责声明
 
 本项目与 Cloudflare、Telegram 无任何关联。机器人持有 Cloudflare API 密钥，请妥善保管保密路径与 Token；使用风险自负，作者不对账号或数据损失负责。
